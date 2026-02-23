@@ -1,0 +1,166 @@
+Delivered-To: muhammd.nazim06@gmail.com
+Received: by 2002:a05:6214:c25:b0:897:3369:8d55 with SMTP id a5csp2525800qvd;
+        Sun, 22 Feb 2026 04:47:36 -0800 (PST)
+X-Received: by 2002:a05:6000:2511:b0:437:a49:137d with SMTP id ffacd0b85a97d-4396f153c2bmr10880262f8f.21.1771764456005;
+        Sun, 22 Feb 2026 04:47:36 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1771764455; cv=none;
+        d=google.com; s=arc-20240605;
+        b=KkUoq5GP4UG3JdPeDsbvjknBo7Mm76n2rzFoCaqDWZUnSPDdFZhmPUkJVtF/na8Bxa
+         PzDP69ds9bHOt9ankeEdMpZzXJ1ytrqpdwheSbsUu/aI0PF5CNbyUnbb1RbvbYngqZ0n
+         FXxhw4X4NS5E+sDw17LXrVn/4Z3uLmt8uGQ0JP80x0I3BRXMTrpzKpHEE0hLEijlRH0u
+         u4LEk4USLWAgrturWzp5DhxS2FjoxUwcyXTpxdjg/mpNWxgJ9KdF3LLHL9Dcs7yG1BIS
+         pTbeAkLNS817EbQMITjYUTI+NDbpz/DiHbtWFmYPwVm6qpq16Y7kxg3To9jJdX7xaRqt
+         JEnQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:feedback-id:list-unsubscribe:list-unsubscribe-post
+         :message-id:subject:reply-to:from:to:date:dkim-signature
+         :dkim-signature;
+        bh=Hz105jX2ivpqGl4SYz8NFRMA6CVyDFm7GuVdoYSJk7A=;
+        fh=QYSAfuUp0BwH6BJNaTnTj98WHMk0au8l1+vHMi30OEk=;
+        b=Fz3jHSlZwPPpXWpX5MpYc+kHvEmiQKTNlstWmhDvrgBm90IzBCNKhKya7B4rIFXeRU
+         ZL/SwsFuOkehc2Mdp+YLnDwadK+Z7XYr6UWc9SY0NbYRx/RNy25CkxfYJzsNZTS4eFuo
+         +wg953kpPLA5MQkafKExvTAsrgQOVZXbhaJ0EfWVFvpMHLyqI8ViEj+ojsAPoTShf3pg
+         82Raefy8fuFkp1AqOF/H+xxDuHs96DtW0YnySbguJXjpaXsyj/9AvUJmFfxQ1pwkYzcS
+         4rPeN0RoRuxOe2L3pMonqONS4KGbir7BpJDmBpRM1PbdZKI/FeELhq+aMp/zglBJh2wG
+         M35w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@scoutit.co.in header.s=nce2048 header.b=D5Mka4mu;
+       dkim=pass header.i=@ncm14.com header.s=emm header.b=nnUrtBzA;
+       spf=pass (google.com: domain of campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in designates 103.69.40.142 as permitted sender) smtp.mailfrom="campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=scoutit.co.in
+Return-Path: <campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in>
+Received: from newmta6-40.142.etransmail.com (newmta6-40.142.etransmail.com. [103.69.40.142])
+        by mx.google.com with ESMTPS id ffacd0b85a97d-43970d6fb7bsi9434089f8f.207.2026.02.22.04.47.35
+        for <muhammd.nazim06@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sun, 22 Feb 2026 04:47:35 -0800 (PST)
+Received-SPF: pass (google.com: domain of campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in designates 103.69.40.142 as permitted sender) client-ip=103.69.40.142;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@scoutit.co.in header.s=nce2048 header.b=D5Mka4mu;
+       dkim=pass header.i=@ncm14.com header.s=emm header.b=nnUrtBzA;
+       spf=pass (google.com: domain of campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in designates 103.69.40.142 as permitted sender) smtp.mailfrom="campaign-scoutitcee-194522-152001-161080-i-e=gmail.com@ncdelivery.scoutit.co.in";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=scoutit.co.in
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=scoutit.co.in; s=nce2048;
+	h=content-type:mime-version:feedback-id:list-unsubscribe:list-unsubscribe-post:
+	 message-id:subject:reply-to:from:to:from:to:subject;
+	bh=Hz105jX2ivpqGl4SYz8NFRMA6CVyDFm7GuVdoYSJk7A=;
+	b=D5Mka4mutjKKX5cVHI7/It0lup56Qy4UhytyX5/O+MIVENU7TNHYIGPtc+353AZsGTKklTwXtybzp
+	 L3rYc3LLjdEeqk/DpDZpbBeg2LK3meQQ95jZQr7hZJtqLhHKcJkQ35SKb/cD9ngzjz5AdEB0njkf17
+	 oF5WNfNRb8ppNdLTZzD2zz5qEla0WXTM24Ic8gvC1cNiup5Cr6RRPRPRDNI+LLXnEgQFFz+y+U8MAD
+	 79ZC2nz54oVQUsdViHcfU/aUmgj3PkqZfKEamat+aKtrl4w6fYcphZe9I5LL3DCPYAOruDw3K0mbP7
+	 EsROMZUCrQ4gYFAydsRCjisTehiaUmA==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=ncm14.com; s=emm;
+	h=content-type:mime-version:feedback-id:list-unsubscribe:list-unsubscribe-post:
+	 message-id:subject:reply-to:from:to:from:to:subject;
+	bh=Hz105jX2ivpqGl4SYz8NFRMA6CVyDFm7GuVdoYSJk7A=;
+	b=nnUrtBzAk4RzXtztwD0yxBIfhCCvLh+CkYvtNcLI+ylCBp28MPzJDddRyzI2Xl53obRUpsG4RRdc0
+	 iTS6e/XhLbSPwOJvzTP57usOfUVGcnVRX56OfCNI8VdWxDAUQpvlxR3i2XAMrqhTGQVhDwPyYoDfTD
+	 GDNnNH5P+tQHHCGg=
+Date: Sun, 22 Feb 2026 18:17:35 +0530
+To: muhammd.nazim06@gmail.com
+From: =?UTF-8?B?RGluZXNoIGZyb20gU2NvdXRpdA==?= <noreply@scoutit.co.in>
+Reply-To: support@scoutit.in
+Subject: Complete your application for Software Engineer - Backend role!
+Message-ID: <9887714704161080@ncdelivery.scoutit.co.in>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://unsub-cee.netcorecloud.net/vtrack?ul=BVdUCQ8GTVIaXkVdUlUPUU1YAkoPCAQBdFJcVA1dGQcKD00eTgg=&ml=BVRXCQcHTVMaTw==&sl=dh0qemJKZDAaYH1hT10OXA1dTUMFCkFDXUEfVgsfXgoZUg==&clientid=194522&c=000>, <mailto:uns-scoutitcee-194522-152001-161080-i-20a881c8797736b0ce0b770070420be9@ncdelivery.scoutit.co.in?subject=Unsubscribe>
+X-Mailer: NetcoreCloud Mailer
+X-Mta-Source: scoutitcee_194522
+Feedback-ID: 152:194522:20260222181617:nczc
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="b1_2af43b268d23f0190d091d046fbcf0e9"
+
+
+
+
+--b1_2af43b268d23f0190d091d046fbcf0e9
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Muhammed Nazim,
+
+
+
+
+  We received your application for the Software Engineer - Backend role at Evnek. However, we still need some additional details to consider you for the next steps.
+
+
+
+
+
+
+  Apply and submit your complete details here: 
+  
+    https://scoutit.in/apply/software-engineer-backend-evnek-remote
+  
+
+
+
+
+
+
+  The deadline to complete application is 23rd February 2026.
+
+
+
+
+
+
+
+  Note: Scoutit is an independent job discovery and candidate sourcing partner integrated with Foundit. All applications, candidate screening, and hiring-related actions are conducted directly on Foundit by the respective employer’s authorized recruitment team. Candidate data is securely transmitted only for official hiring purposes.
+
+
+
+
+
+
+Regards,
+Team Scoutit
+--Click Here to unsubscribe from this newsletter.
+
+
+--b1_2af43b268d23f0190d091d046fbcf0e9
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+<html>
+<head>
+<meta content="text/html;charset=UTF-8" http-equiv="Content-Type"><title></title>
+</head>
+<body><img border="0" src="https://elink.scoutit.co.in/vtrack?clientid=194522&ul=
+BVdUCQ8GTVIaXkVdUlUPUU1YAkoPCAQBdFJcVA1dGQcKD00eTgg=&ml=BVRXCQcHTVMaA0w=&sl=dh0qRWJlTTArZ0xQX1EMXk1FAF8TEV1DGlZeGw1fS1Q=&c=0000" ><div style="font-family: Arial; font-size: small;">Hi Muhammed Nazim,</div>
+<div style="font-family: Arial; font-size: small;"><br>
+</div>
+<div style="font-family: Arial; font-size: small;">
+We received your application for the <b>Software Engineer - Backend</b> role at <b>Evnek</b>. However, we still need some additional details to consider you for the next steps.
+</div>
+<div style="font-family: Arial; font-size: small;"><br></div>
+<div style="font-family: Arial; font-size: small;">
+<b>Apply and submit your complete details here</b>: 
+<a href="https://scoutit.in/apply/software-engineer-backend-evnek-remote" target="_blank" style="color: #0000EE; text-decoration: underline;">
+https://scoutit.in/apply/software-engineer-backend-evnek-remote
+</a>
+</div>
+<div style="font-family: Arial; font-size: small;"><br></div>
+<div style="font-family: Arial; font-size: small;">
+The deadline to complete application is <b>23rd February 2026</b>.
+</div>
+<div style="font-family: Arial; font-size: small;"><br>
+</div>
+<div style="font-family: Arial; font-size: small;">
+<i>Note: Scoutit is an independent job discovery and candidate sourcing partner integrated with Foundit. All applications, candidate screening, and hiring-related actions are conducted directly on Foundit by the respective employer&rsquo;s authorized recruitment team. Candidate data is securely transmitted only for official hiring purposes.</i>
+</div>
+<div style="font-family: Arial; font-size: small;"><br></div>
+<div style="font-family: Arial; font-size: small;">Regards,</div>
+<div style="font-family: Arial; font-size: small;">Team Scoutit</div>
+<br/><div><p style='font-size: 12px;line-height: normal;font-family: arial;text-align: center;' >--<br><a href="https://elink.scoutit.co.in/vtrack?clientid=194522&ul=
+BVdUCQ8GTVIaXkVdUlUPUU1YAkoPCAQBdFJcVA1dGQcKD00eTgg=&ml=BVRXCQcHTVMaBwUGTw==&sl=dh0wRWJlTTArZ0xQX1EMXk1FAF8TEV1DGlZeGw1fS1Q=&pp=0&fl=XBURSQ0ZHhAHW1kBHVUDXA9RFlEUARpUWxtYW0tCVAsQFlgWUVxXHA==&ext=cD1zbXVuc3ViJm1pZD0xNTImdWlkPVtVTklRSURdJnd2aWQ9MDAx"  >Click Here</a> to unsubscribe from this newsletter.<br><br></div></body>
+</html>
+
+
+
+--b1_2af43b268d23f0190d091d046fbcf0e9--
